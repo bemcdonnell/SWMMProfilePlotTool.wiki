@@ -2,4 +2,4 @@ Welcome to the SWMMProfilePlotTool wiki!
 
 Example Video Plot
 
-[[basic_animation.mp4]]
+[Youtube Video Example](https://youtu.be/YYZ6Of1RXzM)
